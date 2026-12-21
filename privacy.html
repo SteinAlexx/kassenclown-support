@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kassenclown – Datenschutzerklärung</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --accent: #0a6b6e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --border: #2c2c2e;
+        --accent: #38b2ac;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 48px 20px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    p + p, ul {
+      margin-top: 10px;
+    }
+
+    ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    li + li {
+      margin-top: 4px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.875rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Datenschutzerklärung</h1>
+      <p class="subtitle">Kassenclown · Stand: Dezember 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>Keine Datenerhebung</h2>
+      <p>Kassenclown arbeitet vollständig offline. Es werden keinerlei personenbezogene Daten erhoben, gespeichert oder an Server übermittelt.</p>
+      <ul>
+        <li>Kein Account und keine Anmeldung</li>
+        <li>Keine Werbung, keine Analyse-Tools, kein Tracking</li>
+        <li>Keine Drittanbieter-SDKs</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Lokale Speicherung &amp; Export</h2>
+      <p>Alle Gruppen, Teilnehmer, Ausgaben und Einstellungen (Erscheinungsbild und Sprache) bleiben ausschließlich lokal auf deinem Gerät (SwiftData / UserDefaults).</p>
+      <p>Ein Export (Text, PDF oder <code>.kassenclown</code>-Datei) erfolgt nur auf deine ausdrückliche Aktion über die Teilen-Funktion von iOS.</p>
+    </section>
+
+    <section class="card">
+      <h2>Kontakt</h2>
+      <p>Fragen zum Datenschutz: <a href="mailto:kassenclown@web.de">kassenclown@web.de</a></p>
+    </section>
+
+    <hr>
+
+    <section class="card" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p>Kassenclown works completely offline. We do not collect, store, or transmit any personal data to external servers. There are no accounts, ads, analytics, tracking, or third-party SDKs.</p>
+      <p>All groups, members, expenses, and preferences remain exclusively on your device. Exports (text, PDF, or <code>.kassenclown</code> files) only happen when you explicitly use the iOS share sheet.</p>
+      <p>Contact: <a href="mailto:kassenclown@web.de">kassenclown@web.de</a></p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Kassenclown</span>
+      <a href="index.html">Support</a>
+    </footer>
+  </main>
+</body>
+</html>
